@@ -1,0 +1,18 @@
+# Tech Stack
+- Framework: Next.js 15 (App Router)
+- Database/Auth: Supabase
+- Components: ShadcnUI (Radix UI + Tailwind)
+- Styling: Tailwind CSS
+- Icons: Lucide React
+- State Management: Zustand (for Cart)
+
+# App Logic & Preferences
+- Checkout Flow: Implement a "Guest Checkout." Do not require login for customers. 
+- Order Process: Collect Email and Phone Number during checkout for order confirmation.
+- UI Style: "Modern Minimalist" (Clean lines, lots of whitespace, sophisticated typography, subtle slate/zinc colors).
+- Coding Style: Use TypeScript. Prefer Server Components for data fetching. Use 'lucide-react' for all icons.
+
+# Database Schema Hints
+- Products: id, name, description, price, image_url, stock_quantity.
+- Orders: id, customer_email, customer_phone, total_amount, status (pending/paid), created_at.
+- Order_Items: id, order_id, product_id, quantity, price_at_purchase.
